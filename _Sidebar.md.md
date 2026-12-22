@@ -5,6 +5,5 @@
 * [Механики и Лут](Mechanics-Loot)
 * [Враги и Оружие](Enemies-Weapons)
 * [Локации](Locations)
-* [Референсы и Визуал](Art-References)
 * [План разработки (Roadmap)](Roadmap)
 * [Команда](Team)
